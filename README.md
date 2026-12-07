@@ -7,7 +7,7 @@ kind of work.
 
 | Suite | Folder | Covers |
 |---|---|---|
-| Selenium 4 | `selenium_tests/` | Home page, Elements from Text Box to Links |
+| Selenium   | `selenium_tests/` | Home page, Elements from Text Box to Links |
 | Playwright | `playwright_tests/` | Home page, Elements from Broken Links on, Forms, Alerts, Frame & Windows, Widgets, Interactions |
 
 The Selenium suite is kept working but no longer extended; every section from
